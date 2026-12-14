@@ -45,6 +45,7 @@ struct DynamicSagara {
         cur->right->update(cur->lazy, m, rx);
 
         cur->lazy = cur->isLazy = 0;
+        \
     }
 
     void update(ll &l, ll &r, int &val, Node &node, ll lx, ll rx) {
